@@ -1,0 +1,16 @@
+.venv/
+backend/.venv/
+frontend/node_modules/
+backend/backend.out.log
+backend/backend.err.log
+frontend/frontend.out.log
+frontend/frontend.err.log
+*.log
+*.pyc
+__pycache__/
+*.egg-info/
+.env
+.env.local
+/.idea/
+.vscode/
+.DS_Store
